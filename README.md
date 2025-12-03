@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**fpcsa/fpcsa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Generative AI Solution Architect working across **Azure**, **AWS**, **GCP** and on-premise environments.  
+I design and build production-grade systems for **LLMs**, **Gen AI Solutions**, and **Vector/Semantic Search**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Areas of Expertise
+- Generative AI & LLMs
+- AI Agents & MCP Tools  
+- Containerized Microservices (FastAPI, Docker)
+- Vector Databases & Retrieval  
+- Cloud Architecture (Azure / AWS / GCP)  
+- Speech Diarization & Speaker Recognition  
+- Video Intelligence & HLS Streaming
+  
+---
+
+## 🔬 Selected Work
+- **Finance intelligence MCP server** for real-time market analysis
+- **Vector search interfaces** using Qdrant or Azure AI Search  
+- **Media asset management system** with HLS, MinIO, Redis, FFmpeg  
+
+---
+
+## 🛠️ Tech Stack
+**Python**, **FastAPI**, **FastMCP**, **Docker**, **Transformers**,  
+**NVIDIA NeMo**, **Azure AI Search**, **Qdrant**, **Azure**, **AWS**, **GCP**
+
+---
+
+## 🚀 Current Focus
+- Agentic AI workflows + MCP  
+- Multimodal retrieval pipelines  
+- GPU/CPU inference optimization  
+---
